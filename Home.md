@@ -8,4 +8,4 @@
 - Šimon Berka: documentation and Wiki maintenance, iOS testng
 - Tomáš Flimel: PouchDB integration, Android testing
 - Gabriela Kandová: data preparation for database, Android testing
-- Marek Pastierik: team lead, GUI improvement, iOS testing
+- Marek Pastierik: team lead, GUI design, iOS development
