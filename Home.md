@@ -5,7 +5,7 @@
 2. PouchDB integration with offline access and online synchronisation
 
 ## Project roles (in alphabetical order):
-- Šimon Berka: documentation and Wiki maintenance, iOS testng
+- Šimon Berka: documentation and Wiki maintenance, iOS testing
 - Tomáš Flimel: PouchDB integration, Android testing
-- Gabriela Kandová: data preparation for database, Android testing
+- Gabriela Kandová: data preparation for storage, Android testing
 - Marek Pastierik: team lead, GUI design, iOS development
