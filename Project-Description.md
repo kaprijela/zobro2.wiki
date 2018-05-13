@@ -7,7 +7,7 @@
   - required state: texts will be internally stored in a database (pouchDB) and the application will periodically check external server for text/image updates and downloads them without the need to update itself
 
 ## Solutions
-
+*for now both new features are kept in separate branches. They will be merged at the end of the development cycle*
 #### New GUI
 *Will be added before final release*
 
