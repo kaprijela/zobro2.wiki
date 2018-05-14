@@ -12,6 +12,6 @@
 *Will be added before final release*
 
 #### Importing actual texts/images online
-- decision was made to use couchDB on the server side not only to store the texts and images, but also to take care of "time stamping/revisions" so data are pulled from DB server only when new version is available
+- decision was made to use couchDB on the server side not only to store the texts and images, but also to take care of "time stamping/revisions" so data is pulled from DB server only when new version is available
 - for client side the *pouchdb-react-native* project is used (it integrates pouchDB with react native)
 - for now, images are stored as base64 values inside the database (it serves as a workaround for a known bug with couchDB attachments)
