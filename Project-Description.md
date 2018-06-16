@@ -9,7 +9,8 @@
 ## Solutions
 *for now both new features are kept in separate branches. They will be merged at the end of the development cycle*
 #### New GUI
-*Will be added before final release*
+- user interface should handle one hand control now (with reasonable screen size)
+- easier to navigate, better appereance on tablet sized screens
 
 #### Importing actual texts/images online
 - decision was made to use couchDB on the server side not only to store the texts and images, but also to take care of "time stamping/revisions" so data is pulled from DB server only when new version is available
