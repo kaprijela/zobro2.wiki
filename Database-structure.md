@@ -1,4 +1,4 @@
-The application expects every single database entries to contain specific data. Below is a template for Animal entry. For full example please see [this](../blob/dbfiles/db-files/exampleAnimal.json) file.
+The application expects every single database entry to contain specific data. Below is a template for Animal entry. For full example please see [this](../blob/dbfiles/db-files/exampleAnimal.json) file.
 
 ```
 {
