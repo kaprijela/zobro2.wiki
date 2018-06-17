@@ -18,4 +18,5 @@ The application expects every single database entries to contain specific data. 
       "text string with",
       "<Text style={styles.strong}>formatting</Text>"
    ]
-}```
+}
+```
