@@ -3,8 +3,8 @@ The application expects every single database entry to contain specific data. Be
 ```
 {
    "_id" : "alpaka",
-   "facts" : {
-   },
+   "facts" : [
+   ],
    "images" : [
       {
          "full" : "data:image/jpg;base64,/9j/4AA...",
@@ -15,8 +15,8 @@ The application expects every single database entry to contain specific data. Be
       "text string"
    ],
    "text_child" : [
-      "text string with",
-      "<Text style={styles.strong}>formatting</Text>"
+      "text string representing a paragraph",
+      "another string"
    ]
 }
 ```
